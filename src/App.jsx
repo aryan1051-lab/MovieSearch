@@ -18,7 +18,7 @@ const App = () => {
       return;
     }
 
-    const apiKey = "1fa7c1a2";
+    const API_KEY = "1fa7c1a2";
     const url = `https://www.omdbapi.com/?apikey=${API_KEY}&s=${encodeURIComponent(search)}`;
 
     try {
